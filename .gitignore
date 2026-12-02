@@ -6,3 +6,4 @@ __pycache__/
 *.docx
 *.wav
 *.m4a
+_colab/
